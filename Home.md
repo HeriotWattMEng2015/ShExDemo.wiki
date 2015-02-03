@@ -5,7 +5,7 @@ Welcome to the ShExDemo wiki!
 * [W3C Dataset Descriptions: HCLS Community Profile](http://www.w3.org/2001/sw/hcls/notes/hcls-dataset/)
 
 # Past Implementations
-* [Eric Prud'hommeaux's](www.w3.org/People/Eric/) Version 
+* [Eric Prud'hommeaux's](http://www.w3.org/People/Eric/) Version 
     * [HCLS Validator GitHub Repo](https://github.com/AlasdairGray/HCLSValidator)
     * [Simple ShEx demo] (http://www.w3.org/2013/ShEx/SimpleShExDemo)
     * [Fancy ShEx demo](http://www.w3.org/2013/ShEx/FancyShExDemo) 
