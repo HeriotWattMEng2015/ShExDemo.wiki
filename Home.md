@@ -6,15 +6,15 @@ Welcome to the ShExDemo wiki!
 
 # Past Implementations
 * [Eric Prud'hommeaux's](www.w3.org/People/Eric/) Version 
-** [HCLS Validator GitHub Repo](https://github.com/AlasdairGray/HCLSValidator)
-** [Simple ShEx demo] (http://www.w3.org/2013/ShEx/SimpleShExDemo)
-** [Fancy ShEx demo](http://www.w3.org/2013/ShEx/FancyShExDemo) 
-** [Shape Expressions Primer](http://www.w3.org/2013/ShEx/Primer) - A general introduction to the Shape Expressions language
+* * [HCLS Validator GitHub Repo](https://github.com/AlasdairGray/HCLSValidator)
+* * [Simple ShEx demo] (http://www.w3.org/2013/ShEx/SimpleShExDemo)
+* * [Fancy ShEx demo](http://www.w3.org/2013/ShEx/FancyShExDemo) 
+* * [Shape Expressions Primer](http://www.w3.org/2013/ShEx/Primer) - A general introduction to the Shape Expressions language
 * Alasdair Gray's 
-** [HCLS Validator GitHub Repo](https://github.com/AlasdairGray/HCLSValidator)
-** [Online stable demo](http://www.macs.hw.ac.uk/~ajg33/HCLSValidator)
-** [Online latest demo](http://htmlpreview.github.io/?https://github.com/AlasdairGray/HCLSValidator/blob/master/index.html)
-** [hcls-validator.shex](https://github.com/AlasdairGray/HCLSValidator/blob/master/hcls-validator.shex)
+* * [HCLS Validator GitHub Repo](https://github.com/AlasdairGray/HCLSValidator)
+* * [Online stable demo](http://www.macs.hw.ac.uk/~ajg33/HCLSValidator)
+* * [Online latest demo](http://htmlpreview.github.io/?https://github.com/AlasdairGray/HCLSValidator/blob/master/index.html)
+* * [hcls-validator.shex](https://github.com/AlasdairGray/HCLSValidator/blob/master/hcls-validator.shex)
 
 # Syntaxes
 * [Turtle (Terse RDF Triple Language)](http://en.wikipedia.org/wiki/Turtle_(syntax)) - Parsed by N3.js
