@@ -10,6 +10,7 @@ http://en.wikipedia.org/wiki/RDF/XML
 [TriG syntax)(http://en.wikipedia.org/wiki/TriG_%28syntax%29) - Parsed by N3.js
 [N-Triples](http://en.wikipedia.org/wiki/N-Triples) - Parsed by N3.js
 [RDF/XML](http://en.wikipedia.org/wiki/RDF/XML) - Parsed by rdflib.js
+[Notation3](http://en.wikipedia.org/wiki/Notation3) - Parsed by rdflib.js
 [JSON-LD](http://en.wikipedia.org/wiki/JSON-LD) - Parsed by jsonld.js
 
 # Parsers
