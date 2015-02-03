@@ -6,7 +6,7 @@ Welcome to the ShExDemo wiki!
 
 # Syntaxes
 * [Turtle (Terse RDF Triple Language)](http://en.wikipedia.org/wiki/Turtle_(syntax)) - Parsed by N3.js
-* [TriG syntax)(http://en.wikipedia.org/wiki/TriG_%28syntax%29) - Parsed by N3.js
+* [TriG syntax](http://en.wikipedia.org/wiki/TriG_%28syntax%29) - Parsed by N3.js
 * [N-Triples](http://en.wikipedia.org/wiki/N-Triples) - Parsed by N3.js
 * [RDF/XML](http://en.wikipedia.org/wiki/RDF/XML) - Parsed by rdflib.js
 * [Notation3](http://en.wikipedia.org/wiki/Notation3) - Parsed by rdflib.js
@@ -14,5 +14,5 @@ Welcome to the ShExDemo wiki!
 
 # Parsers
 * [N3.js](https://github.com/RubenVerborgh/N3.js) supports parsing Turtle, TriG, N-Triples and N-Quads
-* [jsonld.js](https://github.com/digitalbazaar/jsonld.js) supports parsing JSON-LD: https://github.com/digitalbazaar/jsonld.js
-* [rdflib.js](https://github.com/linkeddata/rdflib.js) supports parsing RDF/XML, Turtle and N3: 
+* [jsonld.js](https://github.com/digitalbazaar/jsonld.js) supports parsing JSON-LD
+* [rdflib.js](https://github.com/linkeddata/rdflib.js) supports parsing RDF/XML, Turtle and N3
