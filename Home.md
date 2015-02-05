@@ -21,6 +21,9 @@ Please feel free to add more detail and add more pages.
 * OpenPHACTS Validator (supports almost all syntaxes)
     * [GitHub Repo](https://github.com/openphacts/Validator)
     * [Online Validator](http://openphacts.cs.man.ac.uk:9091/QueryExpander/validate)
+* RDF syntax translator
+    * [RDF Translator](http://rdf-translator.appspot.com/)
+    * [BitBucket Source](https://bitbucket.org/alexstolz/rdf-translator/src)
 
 # Syntaxes
 * [Turtle (Terse RDF Triple Language)](http://en.wikipedia.org/wiki/Turtle_(syntax)) - Parsed by N3.js
