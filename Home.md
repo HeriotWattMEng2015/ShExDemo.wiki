@@ -37,3 +37,6 @@ Please feel free to add more detail and add more pages.
 * [N3.js](https://github.com/RubenVerborgh/N3.js) supports parsing Turtle, TriG, N-Triples and N-Quads
 * [jsonld.js](https://github.com/digitalbazaar/jsonld.js) supports parsing JSON-LD
 * [rdflib.js](https://github.com/linkeddata/rdflib.js) supports parsing RDF/XML, Turtle and N3
+
+#Tools
+* [protege ontology editor](http://protege.stanford.edu/products.php#web-protege) allows to to create an RDF schema in RDF/XML or Turtle
