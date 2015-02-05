@@ -18,7 +18,7 @@ Please feel free to add more detail and add more pages.
     * [Online stable demo](http://www.macs.hw.ac.uk/~ajg33/HCLSValidator)
     * [Online latest demo](http://htmlpreview.github.io/?https://github.com/AlasdairGray/HCLSValidator/blob/master/index.html)
     * [hcls-validator.shex](https://github.com/AlasdairGray/HCLSValidator/blob/master/hcls-validator.shex)
-* OpenPHACTS Validator (supported almost all syntaxes)
+* OpenPHACTS Validator (supports almost all syntaxes)
     * [GitHub Repo](https://github.com/openphacts/Validator)
     * [Online Validator](http://openphacts.cs.man.ac.uk:9091/QueryExpander/validate)
 
