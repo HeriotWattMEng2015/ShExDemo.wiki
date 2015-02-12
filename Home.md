@@ -40,3 +40,9 @@ Please feel free to add more detail and add more pages.
 
 #Tools
 * [protege ontology editor](http://protege.stanford.edu/products.php#web-protege) allows to to create an RDF schema in RDF/XML or Turtle
+
+#OpenPHACTS Example
+This can be used to generate test data which can be validated using the existing validator. We can then build a ShEx Schema for OpenPHACTS to test the same data against our own validator whilst developing.
+* [W3C Dataset descriptor](http://www.openphacts.org/specs/2013/WD-datadesc-20130912/)
+* [VoID OpenPHACTS RDF Data Generator](http://voideditor.cs.man.ac.uk/)
+* [VoID OpenPHACTS Validator](http://openphacts.cs.man.ac.uk:9090/OPS-IMS/validateVoid)
