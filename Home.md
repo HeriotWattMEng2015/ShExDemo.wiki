@@ -3,11 +3,11 @@ Welcome to the ShExDemo wiki!
 Please feel free to add more detail and add more pages.
 
 # Project Description Links
-* [HCLS Dataset Description Validator](https://docs.google.com/document/d/1jZqdd05qmA8fFMllpc4faVLFXHEBxm5CScU-nXRP2Lk/edit) (Requires author's permission to view)
-* [W3C Dataset Descriptions: HCLS Community Profile](http://www.w3.org/2001/sw/hcls/notes/hcls-dataset/)
-* [Shape Expressions Primer](http://www.w3.org/2013/ShEx/Primer) - A general introduction to the Shape Expressions language
+* [Project Document: HCLS Dataset Description Validator](https://docs.google.com/document/d/1jZqdd05qmA8fFMllpc4faVLFXHEBxm5CScU-nXRP2Lk/edit) (Requires author's permission to view)
 * [Most up to date HCLC Dataset Description GitHub branch](https://github.com/joejimbo/HCLSDatasetDescriptions/tree/WorkingExample)
 * [Up to date HCLC Dataset Description HTML](http://htmlpreview.github.io/?https://github.com/joejimbo/HCLSDatasetDescriptions/blob/master/Overview.html)
+* [OLD W3C Dataset Descriptions: HCLS Community Profile](http://www.w3.org/2001/sw/hcls/notes/hcls-dataset/)
+* [Shape Expressions Primer](http://www.w3.org/2013/ShEx/Primer) - A general introduction to the Shape Expressions language
 
 # Past Implementations
 * [Eric Prud'hommeaux's](http://www.w3.org/People/Eric/) Version 
